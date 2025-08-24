@@ -1,0 +1,11 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+animal = random.choice(['cat', 'dog', 'rabbit', 'bird'])
+number = random.randint(1, 10)
+
+print(f"My favorite color is {random.choice(colors)}")
+print(f"I have {number} {animal}s as pets")
+print("Today is a good day to go for a walk")
+```
